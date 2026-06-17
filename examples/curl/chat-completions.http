@@ -1,0 +1,16 @@
+### Health
+GET http://127.0.0.1:8000/health
+
+### Chat Completions
+POST http://127.0.0.1:8000/v1/chat/completions
+Content-Type: application/json
+X-Request-ID: local-example-001
+
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Say hello from MinTok"
+    }
+  ]
+}

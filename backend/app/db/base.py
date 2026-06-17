@@ -1,0 +1,2 @@
+"""Database base models."""
+

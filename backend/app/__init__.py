@@ -1,0 +1,2 @@
+"""MinTok backend application package."""
+

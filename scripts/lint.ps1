@@ -1,0 +1,2 @@
+# Lint helper script placeholder.
+
